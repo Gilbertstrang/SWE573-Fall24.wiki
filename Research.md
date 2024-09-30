@@ -9,3 +9,8 @@ This page is about what has been researched for the project.
 
 
 ## Wikidata
+
+Wikidata is a free, collaborative, multilingual, secondary database project that collects organized information to support Wikipedia, Wikimedia Commons, other wikis in the Wikimedia movement, and beyond.
+
+It uses **Markdown** for its syntax.
+
