@@ -6,10 +6,11 @@ This page is about what has been researched for the project.
 
 ## Git
 
-Git is a distributed version control system that tracks versions of your code. It was created to be used for Linux kernel development by Linus Torvalds. 
+Git is a distributed version control system that tracks versions of your code. It was created to be used for Linux kernel development by Linus Torvalds.
 
 Git's structure is an acyclic directed graph. Each commit is a node in the graph, and branches and tags are pointers to nodes.
 
+[Relevant video for learning git](https://youtu.be/1ffBJ4sVUb4?si=et1sJwg4ePmOs8EN)
 
 ### Some useful git commands
 
