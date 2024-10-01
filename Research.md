@@ -8,6 +8,8 @@ This page is about what has been researched for the project.
 
 Git is a distributed version control system that tracks versions of your code. It was created to be used for Linux kernel development by Linus Torvalds.
 
+Git maintains a local copy of your repository (repo). This repo tracks commit and version history without connecting to a network or a central server since repos are stored in a directory on every computer. With git you can synchronize with remote repos, and also copy them directly.
+
 Git's structure is an acyclic directed graph. Each commit is a node in the graph, and branches and tags are pointers to nodes.
 
 [Relevant video for learning git](https://youtu.be/1ffBJ4sVUb4?si=et1sJwg4ePmOs8EN)
@@ -93,7 +95,19 @@ Command for sending local commits to the remote repo.
 Command for fetching and merging any commits from the remote branch.
 ## Wikidata
 
-Wikidata is a free, collaborative, multilingual, secondary database project that collects organized information to support Wikipedia, Wikimedia Commons, other wikis in the Wikimedia movement, and beyond.
+Wikidata is a **free, collaborative, multilingual, secondary knowledge base** project that collects organized information to support Wikipedia, Wikimedia Commons, and to anyone in the world.
 
 It uses **Markdown** for its syntax.
 
+### How does Wikidata work?
+
+Wikidata is a central repo that can be accessed by others like Wikipedia. This repo consists of **items**. Each item has a label, a description, and number of aliases. Item id notated as Q with a number after it. For example Q42, the meaning of life, is refer to wiki page of Douglas Adams.
+
+To describe characteristics of an item (like Douglas Adams), items have **properties** and values capsulated as **statements.** Properties are notated with P followed by a number. So for example, P69 is "educated at". Following the example, if you want to specify where he was educated you can specify a value for the school. Hence it becomes:
+
+| Item   | Property | Value   |
+| -------- | ------- |-------- |
+| Q42 | P69  | Q691283    |
+| Douglas Adams | educated at | St. John's College    |
+
+You can also link a property to external database, like coordinates to a place. This is called an **identifier.**
