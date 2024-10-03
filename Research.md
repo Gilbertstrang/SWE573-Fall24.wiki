@@ -154,3 +154,7 @@ Fetching API data in Java:
 ```
 
 After that you can parse json data.
+
+Good resources for Wikidata API:\
+[Official wiki](https://www.wikidata.org/wiki/Wikidata:REST_API) \
+[A good blog post about the API](https://www.jcchouinard.com/wikidata-api-python/)
