@@ -150,6 +150,7 @@ Fetching API data in Java:
   
 
         return result.toString();
+    }
 ```
 
 After that you can parse json data.
