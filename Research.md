@@ -111,3 +111,45 @@ To describe characteristics of an item (like Douglas Adams), items have **proper
 | Douglas Adams | educated at | St. John's College    |
 
 You can also link a property to external database, like coordinates to a place. This is called an **identifier.**
+
+### Wikidata API
+
+Wikidata's wikibase uses REST API. This API allows you to query data by fetching to this endpoint:
+
+`https://www.wikidata.org/w/api.php`
+
+You can add certain parameters with '?' at the beginning, and separated by '&', to the request to tell what data you want. An example using previous item:
+
+`https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q42&format=json`
+
+This URL get entities with Q42 id and formats the query as json. You can check this URL with a web browser.
+
+**wbgetentities** gives you the data from Wikibase. It needs the ID (like Q42). This ID can be found with **wbsearchentities** using labels like "Douglas Adams".
+
+Fetching API data in Java:
+
+```
+    public static String fetchWikidata(String entityId) {
+        StringBuilder result = new StringBuilder();
+    
+        // Create the URL to query the Wikidata API
+        String urlStr = "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=" + entityId + "&format=json";
+
+        URL url = new URL(urlStr);
+        HttpURLConnection conn = (HttpURLConnection) url.openConnection();
+        conn.setRequestMethod("GET");
+
+        // Read the response
+        BufferedReader rd = new BufferedReader(new InputStreamReader(conn.getInputStream()));
+        String line;
+
+        while ((line = rd.readLine()) != null) {
+            result.append(line);
+        }
+        rd.close();
+  
+
+        return result.toString();
+```
+
+After that you can parse json data.
