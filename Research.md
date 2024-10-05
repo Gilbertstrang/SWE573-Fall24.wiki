@@ -128,7 +128,7 @@ This URL get entities with Q42 id and formats the query as json. You can check t
 
 Fetching API data in Java:
 
-```
+```java
     public static String fetchWikidata(String entityId) {
         StringBuilder result = new StringBuilder();
     
