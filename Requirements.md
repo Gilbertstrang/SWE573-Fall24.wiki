@@ -31,6 +31,55 @@
 1. Can users delete their data and account? 
 1. Should there be automated backups?
 
+# Gathered Requirements
+
+1. Description (Asker): vague or precise attributes of the object. Some attributes:\
+    a. Material \
+    b. Size\
+    c. Text and language\
+    d. Color\
+    e. Shape\
+    f. Weight\
+    g. Description of parts\
+    h. Location\
+    i. time period\
+    j. smell\
+    k. taste\
+    l. texture\
+    m. hardness\
+    n. pattern\
+    o. brand\
+    p. print\
+    q. images/icons\
+    r. handmade\
+    s. functionality
+1. Hints (Responder)
+1. Questions (Responder)
+1. Answers (Any Entity: Asker or Responder)
+1. Resolution -mystery solved (tag) :history or music etc. tag
+1. Login to post, otherwise everything is open. No need for a login.
+1. Filter search
+1. Image Search- possible but not required
+1. Questions can be tagged.
+1. There is a chronology to the thread
+1. This is a domain specific application, avoid creating a generic forum.
+1. We need to compare in dates, difference between two dates, so all the information should be computational.
+1. Only covers about objects, nothing else is the priority
+1. It should be machine processable.
+1. Users can delete their accounts but they can not delete threads
+1. Users can post anonymously but the mods can see their id.
+1. Top contributor → people should have intensives to become a better contributor.
+1. It can not be only popularity and quantity, but quality.
+1. Interaction!!!!
+1. Profession, bio in profile
+1. posts, comments and their tags are available
+1. moderators can add tags etc.
+1. Do we want a feed page? Yes.
+1. No direct messages required.
+1. It’s a thread. Can reply to messages.
+1. Handmade objects! It has to be a physical property.
+
+**Tech stack:** You can use Java Spring/Spring Boot or Python Django as framework. For database PostGRESQL or MySQL.
 
 
 # Mock-up Scenario
