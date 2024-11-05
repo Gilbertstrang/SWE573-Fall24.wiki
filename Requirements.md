@@ -82,6 +82,16 @@
 **Tech stack:** You can use Java Spring/Spring Boot or Python Django as framework. For database PostGRESQL or MySQL.
 
 
+# Mock-up Screens
+
+Home page:\
+<img width="758" alt="image" src="https://github.com/user-attachments/assets/b2dd45f4-843c-4ea5-b791-2bd8b64aacad">
+
+Create a post page:
+<img width="1128" alt="image" src="https://github.com/user-attachments/assets/e5039d76-83ae-4888-a257-6e8f20b55e5d">
+
+
+
 # Mock-up Scenario
 
 While cleaning now-deceased grandparents' houses, John Doe finds an interesting looking artifact in one of the dust covered boxes. It has a near perfect square shape, very light and smells terribly plastic. Couldn't understand what this artifact is, John searches internet. After landing on a website about identifying antiques, John searches previous identified objects, hoping that maybe someone already made a post and asked. Seeing no direct results, John creates an account. He enters his email and writes a minimum 8-lenght password. Clicks create a post and writes:
