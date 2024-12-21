@@ -1,0 +1,11 @@
+Some design diagrams for the web app.
+
+### Class diagram of services
+![bLPHRzem47v7uZzOF0MjbVQCAbHA9mrfKwDIkeTg3svoK0l7pco7Yatxx_F59ZXEeEobik_xlilTvxFfhJPKcQhWmy5meBTCb5JHWcISQZqpHh7Noi0YasB9VWFvZAmQ8oiDQWbgnp8WVuO3GZuHodaodf1lJ9iRXE-Dd3f42aXORY4fDfRXGOS9UCTzKhbWWyOy1IMd6TJSGwuhyf4g1mwcBRAKdMIvmw](https://github.com/user-attachments/assets/40a98154-cea4-404f-969b-65ee48ac76db)
+
+### Sequence diagram of creating a post
+
+
+![PP6zRW8n48HxItw7BKE1w5qWH8v8Lu7uUO3bsC8AiOsz4ENju_NTeJEKdlcydXsl4cFa-yzLA-pOHpWbYbg5BDhE1dGCNz4x9dUfrJLsts_YpYS-K7pOZjwDFGLVgmqodZ5bLYjv5-RBvsi6FYCXKxaAUxhTAR5Meote4C70RdiumWA3NOGC9wq6Hw1990EEVkNy8LZ3VgRLn1vfoMaWuOCADq2Y2Z5cDj](https://github.com/user-attachments/assets/5c668900-bbb2-4127-8077-f5fc03669e0f)
+
+
